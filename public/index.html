@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>행사 체크인 — 사번 입력</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<main class="stage">
+  <header class="title">
+    <h1>행사 체크인</h1>
+    <p class="subtitle">사번 7자리를 입력해 주세요</p>
+  </header>
+
+  <section class="display" aria-live="polite">
+    <div class="digits" id="digits">
+      <span class="digit" data-i="0"></span>
+      <span class="digit" data-i="1"></span>
+      <span class="digit" data-i="2"></span>
+      <span class="digit" data-i="3"></span>
+      <span class="digit" data-i="4"></span>
+      <span class="digit" data-i="5"></span>
+      <span class="digit" data-i="6"></span>
+    </div>
+    <div class="hint" id="hint">USB 키패드 또는 화면 버튼으로 입력하세요.</div>
+  </section>
+
+  <section class="keypad" id="keypad" aria-label="숫자 키패드">
+    <button class="key" data-k="1">1</button>
+    <button class="key" data-k="2">2</button>
+    <button class="key" data-k="3">3</button>
+    <button class="key" data-k="4">4</button>
+    <button class="key" data-k="5">5</button>
+    <button class="key" data-k="6">6</button>
+    <button class="key" data-k="7">7</button>
+    <button class="key" data-k="8">8</button>
+    <button class="key" data-k="9">9</button>
+    <button class="key key--fn" data-k="clear">전체 지움</button>
+    <button class="key" data-k="0">0</button>
+    <button class="key key--fn" data-k="back">⌫ 지우기</button>
+  </section>
+
+  <footer class="status" id="status"></footer>
+</main>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__icon" id="modalIcon">✓</div>
+    <h2 class="modal__title" id="modalTitle">입력되었습니다</h2>
+    <p class="modal__sub" id="modalSub"></p>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
